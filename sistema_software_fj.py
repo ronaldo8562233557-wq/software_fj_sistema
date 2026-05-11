@@ -8,8 +8,8 @@ Descripción:
     sin uso de bases de datos. Implementa abstracción, herencia, polimorfismo,
     encapsulación y manejo avanzado de excepciones.
 
-Autores: Equipo de cinco (5) estudiantes
-Curso:   Programación Orientada a Objetos
+Autores: David Andres Meza Petano
+Curso:   Programación
 =============================================================================
 """
 
